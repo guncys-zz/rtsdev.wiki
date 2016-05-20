@@ -26,6 +26,8 @@
 
 ### PPK
 
+Wiki : [PPK](https://github.com/guncys/rtsdev/wiki/PPK) を参照
+
 ### UI
 
 ### アニメーション
